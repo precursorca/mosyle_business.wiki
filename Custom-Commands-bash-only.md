@@ -2,6 +2,6 @@
 
 Whatever shebang you use, Mosyle custom commands run as bash.
 
-So you make them bash.
+So... make them bash:
 
 `#!/bin/bash`
