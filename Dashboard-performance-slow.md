@@ -1,4 +1,4 @@
-# Dashboard performance
+# Dashboard performance slow
 
 Some users complain that their dashboard experience is slow in Chrome, Edge, and Safari.
 
