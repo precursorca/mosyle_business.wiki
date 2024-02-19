@@ -12,7 +12,7 @@ Examples are provided at [installapplicationsdemo](https://github.com/erikng/ins
 
 Although installapplications and DEPNotify are no longer actively maintained they still work fine in macOS 14 Sonoma.
 
-## baseline
+## Baseline
 
 A more modern approach that is being currently developed is Second Son Consulting's [Baseline](https://github.com/SecondSonConsulting/Baseline) - _An MDM agnostic zero touch solution for macOS_
 
