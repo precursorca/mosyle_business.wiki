@@ -2,10 +2,10 @@
 
 Mosyle ticket #184330 noted that sometimes the MDM protocol stops responding, resulting in profiles not being pushed to the client.
 
-One fix is:
+One fix is Sys-Admin's MPF:
 
 [sys-admin-x mpf](https://github.com/sys-admin-x/mpf/)
 
-Another fix is:
+Another fix is Addigy's MDM Watchdog:
 
-[MEM Watchdog](https://addigy.com/mdm-watchdog/)
+[MDM Watchdog](https://addigy.com/mdm-watchdog/)
