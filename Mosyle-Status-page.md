@@ -1,0 +1,1 @@
+[Mosyle Status page](https://status.mosyle.com)
