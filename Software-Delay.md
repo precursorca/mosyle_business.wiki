@@ -1,7 +1,10 @@
 # Software Delay
 
-Mosyle allows you to defer major, minor and app updates from Apple.
-In previous macOS major updates a major deferal also required some value in the other fields.
+Mosyle allows you to defer the advertisement of major, minor and app updates from Apple.
+
+NOTE: This only delays the advertisement of the update in System Settings. It will not prevent a profile in Software Update from applying the update if you have chosen to set an Automate Update deadline in Software Update.
+
+In previous macOS major updates a major advertisement deferal also required some value in the other fields.
 
 Here is a recommended setup (in this example we are deferring Sonoma to Sequoia by 90 days):
 
