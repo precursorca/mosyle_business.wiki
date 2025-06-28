@@ -10,6 +10,6 @@ Here are some links to very useful Mosyle scripts
 [https://github.com/dooglahs/mosyle]
 (https://github.com/dooglahs/mosyle)
 
-## Anders Damsgaard
+## Anders Damsgaard Jensen
 [https://github.com/and992/Mosyle-Scripts]
 (https://github.com/and992/Mosyle-Scripts)
