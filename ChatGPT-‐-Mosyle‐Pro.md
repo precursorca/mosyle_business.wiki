@@ -3,6 +3,7 @@ Yannick Meyer-Wildhagen built a ChatGPT bot that helped him "with Mosyle MDM bet
 [ChatGPT - Mosyle-Pro](https://chatgpt.com/g/g-681f0119d2fc81919b8893d76b80e73e-mosyle-pro)
 
 [https://chatgpt.com/g/g-681f0119d2fc81919b8893d76b80e73e-mosyle-pro](https://chatgpt.com/g/g-681f0119d2fc81919b8893d76b80e73e-mosyle-pro)
+
 Also, if you want to create your own, Yannick offers the scripts to extract Mosyle help articles and create your own LLM:
 
 [https://github.com/argon-analytik/mosyle-pro](https://github.com/argon-analytik/mosyle-pro)
