@@ -8,7 +8,7 @@ Also, if you want to create your own, Yannick offers the scripts to extract Mosy
 
 [https://github.com/argon-analytik/mosyle-pro](https://github.com/argon-analytik/mosyle-pro)
 
-<img width="256" height="256" alt="ChatGPT-Mosyle-Pro" src="https://github.com/user-attachments/assets/cc93709a-00ac-4aa7-89d7-c182de29479c" />(https://chatgpt.com/g/g-681f0119d2fc81919b8893d76b80e73e-mosyle-pro)
+<img width="256" height="256" alt="ChatGPT-Mosyle-Pro" src="https://github.com/user-attachments/assets/cc93709a-00ac-4aa7-89d7-c182de29479c" />
 
 
 
